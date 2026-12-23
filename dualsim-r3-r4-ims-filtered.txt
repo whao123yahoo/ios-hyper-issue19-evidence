@@ -1,0 +1,100 @@
+# Round 3 + 4 filtered / redacted iOS log (dual-SIM 5G build 0c0b255, Xiaomi 17 Pro Max / popsicle)
+# Round 3: 10:52-12:50, 14115 lines (DDS switch + voice SIM picker)
+# Round 4: 12:50-13:03, 13801 lines (SIM2 voice call attempt + IMS registration timeline)
+# Redacted: phone numbers, ICCID/IMEI, IP addresses, UUIDs
+
+=== ROUND 3 (settings / DDS / voice picker) ===
+3461: cell: NAS registered, NR -85 dBm, 4 bars, network "
+4064: hakios-cell: Preferences[331]: -[PSUICellularController specifiers] -> 16: PLACARD_GROUP,CELLULAR_PLACARD,CELLULAR_DATA_OPTIONS_GROUP,MOBILE_DATA_SETTINGS,SUBSCRIPTION_CONTEXT_MENUS_GROUP,PHONEBOOK_TELEPHONY_SETTINGS,APP_DATA_USAGE,,i
+4205: hakios-cell: Preferences[331]: -[PSUICellularController specifiers] -> 18: PLACARD_GROUP,CELLULAR_PLACARD,CELLULAR_DATA_OPTIONS_GROUP,MOBILE_DATA_SETTINGS,SUBSCRIPTION_CONTEXT_MENUS_GROUP,PHONEBOOK_TELEPHONY_SETTINGS,APP_DATA_USAGE,DATA_USAGE_IN_PERIOD,ROAMING_DATA_USAGE_IN_PERIOD,d=?g
+4447: cell: NAS registered, NR -85 dBm, 4 bars, network "
+4934: cell: NAS registered, NR -85 dBm, 4 bars, network "
+4955: hakios-cell: SpringBoard[273]: cellular state kept: mobile data on, data slot 1, voice slot 1
+4956: mpss: dds: SWITCHING DEFAULT DATA SIM 2 -> 1
+4959: mpss: dsd: sending SWITCH_DDS (0x0046) to subscription 1 (permanent)
+4964: mpss: dsd: SWITCH_DDS (0x0046) answer: result 1, error 57
+5109: hakios-cell: Preferences[331]: -[PSUICellularController specifiers] -> 16: PLACARD_GROUP,CELLULAR_PLACARD,CELLULAR_DATA_OPTIONS_GROUP,MOBILE_DATA_SETTINGS,SUBSCRIPTION_CONTEXT_MENUS_GROUP,PHONEBOOK_TELEPHONY_SETTINGS,APP_DATA_USAGE,,i
+5156: hakios-cell: Preferences[331]: -[PSUICellularController specifiers] -> 18: PLACARD_GROUP,CELLULAR_PLACARD,CELLULAR_DATA_OPTIONS_GROUP,MOBILE_DATA_SETTINGS,SUBSCRIPTION_CONTEXT_MENUS_GROUP,PHONEBOOK_TELEPHONY_SETTINGS,APP_DATA_USAGE,DATA_USAGE_IN_PERIOD,ROAMING_DATA_USAGE_IN_PERIOD,d=?g
+5282: cell: the data session is UP: <IP> (the modem's mask <IP> and gateway <IP>; en1 is told /24 and router <IP>), DNS <IP> <IP>, MTU 1500
+5332: cell: NAS registered, NR -85 dBm, 4 bars, network "
+5441: hakios-cell: SpringBoard[273]: cellular state kept: mobile data on, data slot 2, voice slot 1
+5443: mpss: dds: SWITCHING DEFAULT DATA SIM 1 -> 2
+5446: mpss: dsd: sending SWITCH_DDS (0x0046) to subscription 2 (permanent)
+5451: mpss: dsd: SWITCH_DDS (0x0046) answer: result 1, error 57
+5532: hakios-cell: Preferences[331]: Settings: Voice SIM picker: kern.hakios.cellular_voice_sim 1 -> 2
+5533: mpss: voice: SWITCHING DEFAULT VOICE SIM 1 -> 2
+5540: hakios-cell: SpringBoard[273]: cellular state kept: mobile data on, data slot 2, voice slot 2
+6383: cell: NAS registered, NR -79 dBm, 4 bars, network "
+6444: cell: the data session is UP: <IP> (the modem's mask <IP> and gateway <IP>; en1 is told /24 and router <IP>), DNS <IP> <IP>, MTU 1500
+6758: hakios-cell: Preferences[331]: -[PSUICellularController specifiers] -> 16: PLACARD_GROUP,CELLULAR_PLACARD,CELLULAR_DATA_OPTIONS_GROUP,MOBILE_DATA_SETTINGS,SUBSCRIPTION_CONTEXT_MENUS_GROUP,PHONEBOOK_TELEPHONY_SETTINGS,APP_DATA_USAGE,,i
+6951: hakios-cell: Preferences[331]: -[PSUICellularController specifiers] -> 18: PLACARD_GROUP,CELLULAR_PLACARD,CELLULAR_DATA_OPTIONS_GROUP,MOBILE_DATA_SETTINGS,SUBSCRIPTION_CONTEXT_MENUS_GROUP,PHONEBOOK_TELEPHONY_SETTINGS,APP_DATA_USAGE,DATA_USAGE_IN_PERIOD,ROAMING_DATA_USAGE_IN_PERIOD,d=?g
+7336: hakios-cell: Preferences[331]: -[PSUICellularController specifiers] -> 16: PLACARD_GROUP,CELLULAR_PLACARD,CELLULAR_DATA_OPTIONS_GROUP,MOBILE_DATA_SETTINGS,SUBSCRIPTION_CONTEXT_MENUS_GROUP,PHONEBOOK_TELEPHONY_SETTINGS,APP_DATA_USAGE,,i
+7375: hakios-cell: Preferences[331]: -[PSUICellularController specifiers] -> 18: PLACARD_GROUP,CELLULAR_PLACARD,CELLULAR_DATA_OPTIONS_GROUP,MOBILE_DATA_SETTINGS,SUBSCRIPTION_CONTEXT_MENUS_GROUP,PHONEBOOK_TELEPHONY_SETTINGS,APP_DATA_USAGE,DATA_USAGE_IN_PERIOD,ROAMING_DATA_USAGE_IN_PERIOD,d=?g
+7450: cell: NAS registered, NR -82 dBm, 4 bars, network "
+7549: hakios-cell: Preferences[331]: Settings: Voice SIM picker: kern.hakios.cellular_voice_sim 2 -> 1
+7551: hakios-cell: SpringBoard[273]: cellular state kept: mobile data on, data slot 2, voice slot 1
+7552: mpss: voice: SWITCHING DEFAULT VOICE SIM 2 -> 1
+8369: hakios-cell: Preferences[331]: -[PSUICellularController specifiers] -> 16: PLACARD_GROUP,CELLULAR_PLACARD,CELLULAR_DATA_OPTIONS_GROUP,MOBILE_DATA_SETTINGS,SUBSCRIPTION_CONTEXT_MENUS_GROUP,PHONEBOOK_TELEPHONY_SETTINGS,APP_DATA_USAGE,,i
+8449: cell: NAS registered, NR -88 dBm, 4 bars, network "
+8572: hakios-cell: Preferences[331]: -[PSUICellularController specifiers] -> 18: PLACARD_GROUP,CELLULAR_PLACARD,CELLULAR_DATA_OPTIONS_GROUP,MOBILE_DATA_SETTINGS,SUBSCRIPTION_CONTEXT_MENUS_GROUP,PHONEBOOK_TELEPHONY_SETTINGS,APP_DATA_USAGE,DATA_USAGE_IN_PERIOD,ROAMING_DATA_USAGE_IN_PERIOD,d=?g
+9448: cell: NAS registered, NR -86 dBm, 4 bars, network "
+9923: cell: NAS registered, NR -87 dBm, 4 bars, network "
+11817: cell: NAS registered, NR -87 dBm, 4 bars, network "
+13177: [  597.383403]: cell: NAS registered, NR -88 dBm, 4 bars, network "
+13447: [  607.384910]: cell: NAS registered, NR -86 dBm, 4 bars, network "
+13674: [  617.389824]: cell: NAS registered, NR -87 dBm, 4 bars, network "
+14109: [  627.393748]: cell: NAS registered, NR -87 dBm, 4 bars, network "
+
+=== ROUND 4 (SIM2 voice2 channel + IMS registration) ===
+2000: mpss: ims: services 0x302 (IMS data) and 0x28 (IMS RTP) offered to the modem
+2865: hakios-calls: callservicesd[171]: loaded: waiting for callservicesd's call source manager
+7320: mpss: imsa2: IMS REGISTRATION: not registered (TLV 1 = 0), status 0
+7363: mpss: nas2(sub1): REGISTERED WITH A NETWORK, network
+7365: mpss: nas2(sub1): REGISTERED WITH A NETWORK, network
+7570: mpss: nas2(sub1): REGISTERED WITH A NETWORK, network
+7575: ", 8 changes, asked 27 answered 123, data session allowed; 5G on this cell 255, kept from it 255 (255: not told); SIM in; IMS(up=1 reg=0 prof=2); DDS=2/2 SIM2(b=2:0/0 l=1 cs=2 ps=1) reg NR -103 dBm 3 bars "
+7704: mpss: nas2(sub1): REGISTERED WITH A NETWORK, network
+7711: ( (radio 12, -76 dBm); SIM2 registered, 3 bars, d8-e
+7881: mpss: nas2(sub1): REGISTERED WITH A NETWORK, network
+7895: ( (radio 12, -76 dBm); SIM2 registered, 3 bars, d8-e
+7898: hakios-calls: callservicesd[171]: iOS asks CXEndCallAction (CallKit sees delegate nil)
+7899: hakios-calls: callservicesd[171]: iOS ENDS call 65 (hung up)
+7900: mpss: voice2: END call 1 asked by iOS
+7901: mpss: voice2: < answer 0x21, transaction 2054, 18 bytes: result 0, error 0; 02 06 08 21 00 0b 00 02 04 00 00 00 00 00 10 01 00 01
+7902: mpss: voice2: answer 0x21: result 0, error 0
+7903: mpss: voice2: < indication 0x2e, transaction 3, 104 bytes: result 4294967295, error 4294967295; 04 03 00 2e 00 61 00 01 08 00 01 01 08 02 01 04 00 00 10 0f 00 01 01 00 0b <PHONE-HEX> 14 04 00 01 01 19 00 1b 0a 00 01 01 00 00 00 00 00 00 00 00 2b 12 00 01 01 00 00 00 ...
+7904: adsp: voice: mpss: a call no longer has audio
+7905: mpss: voice: CALL 1: disconnecting (8), type 2 (0 voice, 2 VoIP/VoLTE), direction 1 (1 out, 2 in), mode 4 (5 LTE ...)
+7906: mpss: voice: call 1 from/to <PHONE>
+7908: mpss: voice2: < indication 0x2e, transaction 4, 104 bytes: result 4294967295, error 4294967295; 04 04 00 2e 00 61 00 01 08 00 01 01 09 02 01 04 00 00 10 0f 00 01 01 00 0b <PHONE-HEX> 14 04 00 01 01 91 00 1b 0a 00 01 01 00 00 00 00 00 00 00 00 2b 12 00 01 01 00 00 00 ...
+7909: mpss: voice: CALL 1: END (9), type 2 (0 voice, 2 VoIP/VoLTE), direction 1 (1 out, 2 in), mode 4 (5 LTE ...)
+7910: mpss: voice: call 1 from/to <PHONE>
+7994: hakios-calls: callservicesd[171]: the modem answers 0x21: result 0, error 0, call 65
+7995: hakios-calls: callservicesd[171]: call 65: ended (as iOS asked)
+8056: adsp: voice: the call's graphs are down (19957 ms after they began)
+8178: ", 8 changes, asked 32 answered 144, data session allowed; 5G on this cell 255, kept from it 255 (255: not told); SIM in; IMS(up=1 reg=0 prof=2); DDS=2/2 SIM2(b=2:0/0 l=1 cs=2 ps=1) reg LTE -102 dBm 3 bars "
+9100: ", 8 changes, asked 37 answered 164, data session allowed; 5G on this cell 255, kept from it 255 (255: not told); SIM in; IMS(up=1 reg=0 prof=2); DDS=2/2 SIM2(b=2:0/0 l=1 cs=2 ps=1) reg LTE -102 dBm 3 bars "
+11004: mpss: nas2(sub1): REGISTERED WITH A NETWORK, network
+12678: [  106.499649]: mpss: imsa2: IMS REGISTRATION: not registered (TLV 1 = 0), status 0
+12683: [  107.958061]: mpss: nas2(sub1): REGISTERED WITH A NETWORK, network
+12685: [  107.959226]: mpss: nas2(sub1): REGISTERED WITH A NETWORK, network
+12750: [  109.849578]: mpss: nas2(sub1): REGISTERED WITH A NETWORK, network
+12761: ", 8 changes, asked 27 answered 123, data session allowed; 5G on this cell 255, kept from it 255 (255: not told); SIM in; IMS(up=1 reg=0 prof=2); DDS=2/2 SIM2(b=2:0/0 l=1 cs=2 ps=1) reg NR -103 dBm 3 bars "
+12798: [  113.877559]: mpss: nas2(sub1): REGISTERED WITH A NETWORK, network
+12831: [  117.909532]: mpss: nas2(sub1): REGISTERED WITH A NETWORK, network
+12837: [  118.798834]: mpss: voice2: END call 1 asked by iOS
+12838: [  118.800055]: mpss: voice2: < answer 0x21, transaction 2054, 18 bytes: result 0, error 0; 02 06 08 21 00 0b 00 02 04 00 00 00 00 00 10 01 00 01
+12839: [  118.800083]: mpss: voice2: answer 0x21: result 0, error 0
+12840: [  118.800090]: mpss: voice2: < indication 0x2e, transaction 3, 104 bytes: result 4294967295, error 4294967295; 04 03 00 2e 00 61 00 01 08 00 01 01 08 02 01 04 00 00 10 0f 00 01 01 00 0b <PHONE-HEX> 14 04 00 01 01 19 00 1b 0a 00 01 01 00 00 00 00 00 00 00 00 2b 12 00 01 01 00 00 00 ...
+12841: [  118.800131]: adsp: voice: mpss: a call no longer has audio
+12842: [  118.800139]: mpss: voice: CALL 1: disconnecting (8), type 2 (0 voice, 2 VoIP/VoLTE), direction 1 (1 out, 2 in), mode 4 (5 LTE ...)
+12843: [  118.800145]: mpss: voice: call 1 from/to <PHONE>
+12845: [  118.802424]: mpss: voice2: < indication 0x2e, transaction 4, 104 bytes: result 4294967295, error 4294967295; 04 04 00 2e 00 61 00 01 08 00 01 01 09 02 01 04 00 00 10 0f 00 01 01 00 0b <PHONE-HEX> 14 04 00 01 01 91 00 1b 0a 00 01 01 00 00 00 00 00 00 00 00 2b 12 00 01 01 00 00 00 ...
+12846: [  118.802531]: mpss: voice: CALL 1: END (9), type 2 (0 voice, 2 VoIP/VoLTE), direction 1 (1 out, 2 in), mode 4 (5 LTE ...)
+12847: [  118.802542]: mpss: voice: call 1 from/to <PHONE>
+12914: [  119.308299]: adsp: voice: the call's graphs are down (19957 ms after they began)
+12963: ", 8 changes, asked 32 answered 144, data session allowed; 5G on this cell 255, kept from it 255 (255: not told); SIM in; IMS(up=1 reg=0 prof=2); DDS=2/2 SIM2(b=2:0/0 l=1 cs=2 ps=1) reg LTE -102 dBm 3 bars "
+13256: ", 8 changes, asked 37 answered 164, data session allowed; 5G on this cell 255, kept from it 255 (255: not told); SIM in; IMS(up=1 reg=0 prof=2); DDS=2/2 SIM2(b=2:0/0 l=1 cs=2 ps=1) reg LTE -102 dBm 3 bars "
+13510: [  134.023496]: mpss: nas2(sub1): REGISTERED WITH A NETWORK, network
+13751: [  626.440247]: mpss: nas2(sub1): REGISTERED WITH A NETWORK, network
+13796: ", 39 changes, asked 219 answered 901, data session allowed; 5G on this cell 255, kept from it 255 (255: not told); SIM in; IMS(up=1 reg=1 prof=2); DDS=2/2 SIM2(b=2:0/0 l=1 cs=2 ps=1) reg NR -87 dBm 4 bars "
