@@ -1,0 +1,63 @@
+2499: hakios-sms: imagent[126]: built in (libhakios-sms): texts from and to the modem
+2748: hakios-calls: callservicesd[168]: loaded: waiting for callservicesd's call source manager
+3182: mpss: wms: /dev/hakios-sms ready
+3294: hakios-cell: Preferences[378]: -[PSUICellularController shouldShowNoSIMsOrActivatePlansUI] -> NO (call 6)
+3301: hakios-cell: Preferences[378]: -[PSUICellularController createPersonalHotspotSpecifier] -> nil (call 6)
+3302: hakios-cell: Preferences[378]: -[PSUICellularController shouldShowDataPlans] -> NO (call 6)
+3303: hakios-cell: Preferences[378]: -[PSUICellularController specifiers] -> 14: PLACARD_GROUP,CELLULAR_PLACARD,CELLULAR_DATA_OPTIONS_GROUP,MOBILE_DATA_SETTINGS,APP_DATA_USAGE,,i
+3342: hakios-cell: Preferences[378]: -[PSUICellularController specifiers] -> 16: PLACARD_GROUP,CELLULAR_PLACARD,CELLULAR_DATA_OPTIONS_GROUP,MOBILE_DATA_SETTINGS,APP_DATA_USAGE,DATA_USAGE_IN_PERIOD,ROAMING_DATA_USAGE_IN_PERIOD,d=?g
+3373: cell: so far 437 packets to the modem, 507 from it; dropped 14 out, 6 in; 0 not IPv4; ARP 8, DHCP 5; session up; IPA: to the modem 444 packets (55687 bytes, 0 dropped), from it 513 (444724 bytes), 0 to the LAN endpoint; errors 0/0/0; channels 2/2/2/2
+3375: cell: NAS registered, LTE -92 dBm, 4 bars, network "
+3486: hakios-cell: Preferences[378]: CommCenter error #200: NSCocoaErrorDomain 4099 f
+3713: mpss: nas: REGISTERED WITH A NETWORK, network
+3737: hakios-cell: Preferences[378]: About: SIM status of line 1: nil
+3738: hakios-cell: Preferences[378]: CT: data settings -> err 2/5: answered here (1 1 0)
+3739: hakios-cell: Preferences[378]: CT: radio dead -> err 1/19: answered here (alive)
+3740: hakios-cell: Preferences[378]: CT: sim required -> err 2/5: answered here (yes)
+3741: hakios-cell: Preferences[378]: NETRB: hotspot state 1020/0 (ret 1): answered here (off)
+3757: hakios-cell: Preferences[378]: -[PSUICellularController specifiers] -> 14: PLACARD_GROUP,CELLULAR_PLACARD,CELLULAR_DATA_OPTIONS_GROUP,MOBILE_DATA_SETTINGS,APP_DATA_USAGE,,i
+3798: hakios-cell: Preferences[378]: -[PSUICellularController specifiers] -> 16: PLACARD_GROUP,CELLULAR_PLACARD,CELLULAR_DATA_OPTIONS_GROUP,MOBILE_DATA_SETTINGS,APP_DATA_USAGE,DATA_USAGE_IN_PERIOD,ROAMING_DATA_USAGE_IN_PERIOD,d=?g
+5046: hakios-sms: MessagesBlastDoorService[389]: BlastDoor told it is sandboxed
+5112: hakios-calls: InCallService[390]: in the in-call screen: 4 of 4 TURouteController picks watched
+5113: hakios-calls: InCallService[390]: in the in-call screen: 6 of 6 route list methods given our earpiece + speaker when empty
+5548: mpss: nas: REGISTERED WITH A NETWORK, network
+5992: hakios-sms: MessagesBlastDoorService[398]: BlastDoor told it is sandboxed
+6178: hakios-calls: callservicesd[168]: iOS asks CXStartCallAction (CallKit sees delegate nil)
+6179: hakios-calls: callservicesd[168]: iOS DIALS (11 digits)
+6181: hakios-calls: InCallService[390]: the screen's REAL routes now (2): "hakios.speaker" SPEAKER, "hakios.receiver" RECEIVER
+6219: hakios-calls: callservicesd[168]: call 1 = the one iOS dialed
+6220: hakios-calls: callservicesd[168]: call 1: connecting (told iOS)
+6221: hakios-calls: callservicesd[168]: the modem answers 0x20: result 0, error 0, call 1
+6687: hakios-calls: callservicesd[168]: call 1: CONNECTED
+6753: 2026-12-23 10:51:21.117448+0800 wifid[37:6251] [connection] [0x10560fac0] activating connection: mach=true listener=false peer=false name=com.apple.commcenter.coretelephony.xpc
+6758: dualSimCapabilityDidChange,
+6765: subscriptionInfoDidChange,
+6768: activeSubscriptionsDidChange
+6770: dualSimCapabilityDidChange,
+6777: subscriptionInfoDidChange,
+6780: activeSubscriptionsDidChange
+6782: 2026-12-23 10:51:21.117969+0800 wifid[37:6251] [Client] Updating selectors failed with: Error Domain=NSCocoaErrorDomain Code=4099 "The connection to service named com.apple.commcenter.coretelephony.xpc was invalidated: Connection init failed at lookup with error 3 - No such process." UserInfo={NSDebugDescription=The connection to service named com.apple.commcenter.coretelephony.xpc was invalidated
+6783: 2026-12-23 10:51:21.118013+0800 wifid[37:6251] [Client] Updating selectors after delegate addition failed with: Error Domain=NSCocoaErrorDomain Code=4099 "The connection to service named com.apple.commcenter.coretelephony.xpc was invalidated: Connection init failed at lookup with error 3 - No such process." UserInfo={NSDebugDescription=The connection to service named com.apple.commcenter.coretelep
+6786: 2026-12-23 10:51:21.118744+0800 wifid[37:6250] [connection] [0x10560fac0] activating connection: mach=true listener=false peer=false name=com.apple.commcenter.xpc
+6790: 2026-12-23 10:51:21.118951+0800 wifid[37:6250] [MessageCenter] MMS configured check requested for slot CTSubscriptionSlotOne
+6792: 2026-12-23 10:51:21.119024+0800 wifid[37:6250] [MessageCenter] MMS configured check for slot kSmsIsMmsConfigured failed (2, 5) retrying...
+6793: 2026-12-23 10:51:21.119054+0800 wifid[37:6250] [MessageCenter] MMS configured check for slot kSmsIsMmsConfigured failed (2, 5) retrying...
+6794: 2026-12-23 10:51:21.119085+0800 wifid[37:6250] [MessageCenter] MMS configured check for slot kSmsIsMmsConfigured failed (2, 5) retrying...
+6822: 2026-12-23 10:51:21.121160+0800 wifid[37:1061] [MessageCenter] MMS configured check requested for slot CTSubscriptionSlotOne
+6823: 2026-12-23 10:51:21.121193+0800 wifid[37:1061] [MessageCenter] MMS configured check for slot kSmsIsMmsConfigured failed (2, 5) retrying...
+6824: 2026-12-23 10:51:21.121294+0800 wifid[37:1061] [MessageCenter] MMS configured check for slot kSmsIsMmsConfigured failed (2, 5) retrying...
+6825: 2026-12-23 10:51:21.121318+0800 wifid[37:1061] [MessageCenter] MMS configured check for slot kSmsIsMmsConfigured failed (2, 5) retrying...
+7229: hakios-calls: InCallService[390]: the screen's routes: "hakios.receiver" RECEIVER, "hakios.speaker" SPEAKER
+7230: hakios-calls: InCallService[390]: the screen picks OUR route THE LOUDSPEAKER
+7231: hakios-calls: callservicesd[168]: the in-call screen picked THE LOUDSPEAKER
+8127: hakios-calls: callservicesd[168]: iOS asks CXEndCallAction (CallKit sees delegate nil)
+8128: hakios-calls: callservicesd[168]: iOS ENDS call 1 (hung up)
+8169: hakios-calls: callservicesd[168]: the modem answers 0x21: result 0, error 0, call 1
+8170: hakios-calls: callservicesd[168]: call 1: ended (as iOS asked)
+9156: hakios-cell: Preferences[378]: CommCenter asked getActiveContexts: (signature): ANSWERED here
+9157: hakios-cell: Preferences[378]: About: SIM status of line 1: nil
+9158: hakios-cell: Preferences[378]: CT: data settings -> err 2/5: answered here (1 1 0)
+9159: hakios-cell: Preferences[378]: CT: radio dead -> err 1/19: answered here (alive)
+9160: hakios-cell: Preferences[378]: CT: sim required -> err 2/5: answered here (yes)
+9183: hakios-cell: Preferences[378]: NETRB: hotspot state 1020/0 (ret 1): answered here (off)
+9510: hakios-cell: Preferences[378]: About: SIM status of line 1: nil
