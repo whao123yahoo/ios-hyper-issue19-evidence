@@ -1,0 +1,55 @@
+mpss: mwatch: +0 ms: the modem's state 0
+mpss: mwatch: +260 ms: the modem's state 0x6 READY HANDOVER
+mpss: mwatch: the modem wrote a crash reason: crash reason (item 421): SFR Init: wdog or kernel error suspected.
+mpss: THE MODEM IS UP (READY after 0 ms)
+mpss: popsicle: the modem is up (hakios.adsp.c); its files' buffer, then steps 8 to 11
+mpss: popsicle: the modem's files: 4 of 4 loaded
+hakios-sms: imagent[125]: built in (libhakios-sms): texts from and to the modem
+hakios-calls: callservicesd[168]: loaded: waiting for callservicesd's call source manager
+mpss: mwatch: +5720 ms: the modem's "ipa" entry 0
+2026-12-23 09:11:06.633572+0800 wifid[37:1355] [connection] [0x103344a00] activating connection: mach=true listener=false peer=false name=com.apple.commcenter.coretelephony.xpc
+2026-12-23 09:11:06.633998+0800 wifid[37:1318] [connection] [0x103344c80] activating connection: mach=true listener=false peer=false name=com.apple.commcenter.coretelephony.xpc
+2026-12-23 09:11:06.634340+0800 wifid[37:1318] [Client] Updating selectors failed with: Error Domain=NSCocoaErrorDomain Code=4099 "The connection to service named com.apple.commcenter.coretelephony.xpc was invalidated: Connection init failed at lookup with error 3 - No such process." UserInfo={NSDebugDescription=The connection to service named com.apple.commcenter.coretelephony.xpc was invalidated: Connection init failed at lookup with error 3 - No such process.}
+2026-12-23 09:11:06.634399+0800 wifid[37:1318] [Client] Updating selectors after delegate addition failed with: Error Domain=NSCocoaErrorDomain Code=4099 "The connection to service named com.apple.commcenter.coretelephony.xpc was invalidated: Connection init failed at lookup with error 3 - No such process." UserInfo={NSDebugDescription=The connection to service named com.apple.commcenter.coretelephony.xpc was invalidated: Connection init failed at lookup with error 3 - No such process.}
+cell: so far 531 packets to the modem, 460 from it; dropped 22 out, 7 in; 0 not IPv4; ARP 4, DHCP 4; session up; IPA: to the modem 538 packets (58610 bytes, 0 dropped), from it 467 (360675 bytes), 0 to the LAN endpoint; errors 0/0/0; channels 2/2/2/2
+cell: rings: modem-rx: next 255 done 192 events 192; ch 0 0x9 63 0x9; ev 0 0x9 63 0x9 | modem-tx: next 538 done 538 events 538; ch 26 0x9 26 0x9; ev 26 0x9 25 0x9 | GSI status 0x1
+cell: NAS registered, LTE -99 dBm, 4 bars, network "
+hakios-sms: imagent[125]: way in: sendMessage:toChatID:identifier:style:
+hakios-sms: imagent[125]: SEND (Messages) style -, 14 characters, to a number (11 digits, type 0x81)
+mpss: wms: SENDING a message of 27 bytes (TPDU 26), transaction 1047, way: IMS; IMS connection on (ims=1), WMS's IMS way 1, its registration 4; registered, LTE, -99 dBm
+mpss: wms: SENT: THE NETWORK TOOK IT (result 0, error 0, RP cause -1, TP cause -1, failure type -1 (0 temporary, 1 permanent), message id 195, after 699 ms)
+hakios-sms: imagent[125]: SEND: 1 of 1 part(s) taken
+hakios-sms: imagent[125]: SEND: THE NETWORK TOOK IT -- the session was told it went
+mpss: wms: MESSAGE 1 (passed on, not stored): format 6 (6: GSM/WCDMA point-to-point), tag 1 (0 read, 1 not read, 2 sent, 3 to send), 25 bytes
+mpss: wms: DELIVERY REPORT for reference 195: status 0: DELIVERED
+hakios-sms: imagent[125]: REPORT: reference 195: DELIVERED to the other phone (the session was told: yes)
+hakios-cell: Preferences[364]: CommCenter asked getActiveContexts: (signature): ANSWERED here
+hakios-cell: Preferences[364]: CT: data settings -> err 2/5: answered here (1 1 0)
+hakios-cell: Preferences[364]: CT: radio dead -> err 1/19: answered here (alive)
+hakios-cell: Preferences[364]: CT: sim required -> err 2/5: answered here (yes)
+hakios-cell: Preferences[364]: About: SIM status of line 1: nil
+hakios-cell: Preferences[364]: NETRB: hotspot state 1020/0 (ret 1): answered here (off)
+hakios-cell: Preferences[364]: -[PSUICellularController shouldShowNoSIMsOrActivatePlansUI] -> NO (call 6)
+hakios-cell: Preferences[364]: -[PSUICellularController createPersonalHotspotSpecifier] -> nil (call 6)
+hakios-cell: Preferences[364]: -[PSUICellularController shouldShowDataPlans] -> NO (call 6)
+hakios-cell: Preferences[364]: -[PSUICellularController specifiers] -> 14: PLACARD_GROUP,CELLULAR_PLACARD,CELLULAR_DATA_OPTIONS_GROUP,MOBILE_DATA_SETTINGS,APP_DATA_USAGE,,i
+hakios-cell: Preferences[364]: -[PSUICellularController specifiers] -> 16: PLACARD_GROUP,CELLULAR_PLACARD,CELLULAR_DATA_OPTIONS_GROUP,MOBILE_DATA_SETTINGS,APP_DATA_USAGE,DATA_USAGE_IN_PERIOD,ROAMING_DATA_USAGE_IN_PERIOD,d=?g
+hakios-cell: Preferences[364]: CommCenter error #200: NSCocoaErrorDomain 4099 f
+cell: so far 531 packets to the modem, 460 from it; dropped 23 out, 7 in; 0 not IPv4; ARP 4, DHCP 4; session up; IPA: to the modem 538 packets (58610 bytes, 0 dropped), from it 467 (360675 bytes), 0 to the LAN endpoint; errors 0/0/0; channels 2/2/2/2
+cell: NAS registered, LTE -92 dBm, 4 bars, network "
+cell: NAS registered, LTE -97 dBm, 4 bars, network "
+hakios-cell: Preferences[364]: CommCenter error #300: NSCocoaErrorDomain 4099 f
+hakios-cell: Preferences[364]: Settings: a specifier's setter ran: setCellularDataEnabled:specifier:
+hakios-cell: Preferences[364]: Settings' Cellular Data switch (performSetterWithValue:): off: kern.hakios.cellular_mode 0 -> 1 (mobile data off, airplane mode off)
+hakios-cell: SpringBoard[33]: status bar: cellular entry published again (network type hidden)
+hakios-cell: SpringBoard[33]: mobile data off: kept for the next start
+cell: the data session is down: <IP> (the modem's mask <IP> and gateway <IP>; en1 is told /24 and router <IP>), DNS <IP> <IP>, MTU 0
+hakios-cell: Preferences[364]: Settings' Cellular Data switch (performSetterWithValue:): on: kern.hakios.cellular_mode 1 -> 0 (mobile data on, airplane mode off)
+hakios-cell: SpringBoard[33]: status bar: cellular entry published again (network type shown)
+hakios-cell: SpringBoard[33]: mobile data on: kept for the next start
+cell: the data session is UP: <IP> (the modem's mask <IP> and gateway <IP>; en1 is told /24 and router <IP>), DNS <IP> <IP>, MTU 1500
+cell: DHCP request answered with an acknowledgement: <IP>/<IP>, router <IP>, DNS <IP> <IP>, MTU 1500
+cell: so far 531 packets to the modem, 460 from it; dropped 25 out, 7 in; 0 not IPv4; ARP 6, DHCP 5; session up; IPA: to the modem 538 packets (58610 bytes, 0 dropped), from it 467 (360675 bytes), 0 to the LAN endpoint; errors 0/0/0; channels 2/2/2/2
+cell: so far 531 packets to the modem, 460 from it; dropped 26 out, 7 in; 0 not IPv4; ARP 7, DHCP 5; session up; IPA: to the modem 538 packets (58610 bytes, 0 dropped), from it 467 (360675 bytes), 0 to the LAN endpoint; errors 0/0/0; channels 2/2/2/2
+cell: so far 531 packets to the modem, 460 from it; dropped 27 out, 7 in; 0 not IPv4; ARP 7, DHCP 5; session up; IPA: to the modem 538 packets (58610 bytes, 0 dropped), from it 467 (360675 bytes), 0 to the LAN endpoint; errors 0/0/0; channels 2/2/2/2
+cell: so far 531 packets to the modem, 460 from it; dropped 28 out, 7 in; 0 not IPv4; ARP 7, DHCP 5; session up; IPA: to the modem 538 packets (58610 bytes, 0 dropped), from it 467 (360675 bytes), 0 to the LAN endpoint; errors 0/0/0; channels 2/2/2/2
